@@ -1,0 +1,16 @@
+{
+	"name": "Uber-ProjectADF",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "uaenorth",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "176f60ac-6e48-4613-ac8c-40a05bc6fdc4",
+		"tenantId": "fcd267c7-a622-4e96-bdd4-08e775d1ccdf"
+	}
+}
